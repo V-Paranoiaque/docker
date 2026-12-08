@@ -1,4 +1,4 @@
-FROM docker.elastic.co/logstash/logstash-oss:9.5.7
+FROM docker.elastic.co/logstash/logstash-oss:9.6.0
 
 RUN bin/logstash-plugin install logstash-output-opensearch
 
